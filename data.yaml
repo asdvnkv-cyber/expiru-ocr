@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['barcode', 'exp-date', 'name', 'prod-date']
+
+roboflow:
+  workspace: -kenek
+  project: expiry-date-detection-ykgql
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/-kenek/expiry-date-detection-ykgql/dataset/dataset

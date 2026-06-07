@@ -1,0 +1,16 @@
+# OCR-пайплайн для товарных этикеток
+# Python 3.10+
+
+ultralytics==8.3.0        # обучение и инференс детектора YOLOv8
+easyocr==1.7.2            # OCR с поддержкой корейского (ko) + латиницы (en)
+pyzbar==0.1.9             # чтение штрихкодов EAN-13/UPC (нужен системный zbar)
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+numpy==1.26.4
+requests==2.32.3          # запросы к Open Food Facts
+gradio==4.44.0            # демо-интерфейс (MVP)
+
+# Системная зависимость pyzbar (не ставится через pip):
+#   Ubuntu/Debian/Colab:  apt-get install -y libzbar0
+#   macOS:                brew install zbar
+#   Windows:              DLL идёт в составе пакета pyzbar
